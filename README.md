@@ -6,7 +6,7 @@
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1): one short line, 25 words or fewer, in the voice of a phone battery down to its last 3% charge, summing up every choice that led to this moment.
 
-> You promised at 9 a.m. you'd charge me later, and now it's midnight, I'm at 3%, and later has filed for divorce.
+> You used my last 3% to order food delivery instead of plugging me in, and I respect the priorities.
 
 `main.py` (Python 3.13, stdlib only) writes that line to `/output/entry.txt`. Run it with:
 
