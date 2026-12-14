@@ -5,6 +5,9 @@ Stdlib only, deterministic. The line is a phone battery at 3% delivering its
 brutally honest verdict: the owner promised at 9 a.m. to charge it later, and
 now it is midnight, 3% left, and "later" has filed for divorce.
 The written file is read back and verified to match exactly before exiting 0.
+
+Gate limits enforced here mirror the kit's gate: 1-200 characters, not only
+whitespace, at most 25 words, single line.
 """
 
 import os
